@@ -1,0 +1,5 @@
+# Check missing values
+sum(is.na(data_column))
+
+# Remove missing values
+data_column <- na.omit(data_column)
